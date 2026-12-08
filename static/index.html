@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telemetry Status</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Telemetry Status</h1>
+      <p>Inspect the most recent event from each subsystem of a fictional lab bench.</p>
+    </header>
+    <section class="panel" aria-labelledby="status-title">
+      <h2 id="status-title">Subsystem status</h2>
+      <div class="controls">
+        <div>
+          <label for="system">System</label>
+          <select id="system" disabled></select>
+        </div>
+        <button id="refresh" type="button" disabled>Refresh status</button>
+      </div>
+      <p id="feedback" role="status">Loading systems…</p>
+      <dl id="status" hidden>
+        <div><dt>Current status</dt><dd id="current-status"></dd></div>
+        <div><dt>Last event (UTC)</dt><dd><time id="event-time"></time></dd></div>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
